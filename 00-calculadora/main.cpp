@@ -27,6 +27,8 @@ int main(){
 		cout<<"La resta es: "<<num1 - num2<<endl;
 	}else if(opcUser == 3){
 		cout<<"La multiplacion es: "<<num1 * num2<<endl;
+	}else if(opcUser == 4){
+		cout<<"La division es: "<<static_cast<double>(num1) / num2<<endl;
 	}
 	
 	return 0;
