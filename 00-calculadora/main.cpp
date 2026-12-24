@@ -21,5 +21,9 @@ int main(){
 	cout<<"Numero 2: ";
 	cin>>num2;
 	
+	if(opcUser == 1){
+		cout<<"La suma es: "<<num1 + num2<<endl;
+	}
+	
 	return 0;
 }
