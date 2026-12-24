@@ -1,0 +1,25 @@
+#include<iostream>
+using namespace std;
+
+int main(){
+	
+	int num1 = 0;
+	int num2 = 0;
+	int opcUser = 0;
+	
+	cout<<"Menu: "<<endl;
+	cout<<"1. suma"<<endl;
+	cout<<"2. resta"<<endl;
+	cout<<"3. multiplicacion"<<endl;
+	cout<<"4. division"<<endl;
+	cout<<"5. salir"<<endl;
+	cout<<"Opcion: ";
+	cin>>opcUser;
+	
+	cout<<"Numero 1: ";
+	cin>>num1;
+	cout<<"Numero 2: ";
+	cin>>num2;
+	
+	return 0;
+}
