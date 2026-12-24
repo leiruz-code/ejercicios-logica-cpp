@@ -25,6 +25,8 @@ int main(){
 		cout<<"La suma es: "<<num1 + num2<<endl;
 	}else if(opcUser == 2){
 		cout<<"La resta es: "<<num1 - num2<<endl;
+	}else if(opcUser == 3){
+		cout<<"La multiplacion es: "<<num1 * num2<<endl;
 	}
 	
 	return 0;
