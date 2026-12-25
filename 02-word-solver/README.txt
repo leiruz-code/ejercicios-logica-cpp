@@ -8,4 +8,4 @@ Prueba 03. Ahora se usa una sola variable para ambos casos. Se empieza asumiendo
 
 Prueba 04. Se amplia el caso con números de 5 dígitos. Se ve un patron.
 
-Prueba 05. El patrón el siguiente: el punto de parada es cuando se lee un salto de linea (10). Cada que no haya ese salto se esta 'insertando' un nuevo digito por lo que multiplicaríamos por 10 y sumariamos el ultimo digito leído. 
+Prueba 05. El patrón el siguiente: el punto de parada es cuando se lee un salto de linea (10). Cada que no haya ese salto se esta 'insertando' un nuevo digito por lo que multiplicaríamos por 10 y sumariamos el ultimo digito leído..
