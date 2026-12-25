@@ -7,3 +7,5 @@ Prueba 02. Hasta ahora hemos visto casos de números de 2 cifras (cuya solución
 Prueba 03. Ahora se usa una sola variable para ambos casos. Se empieza asumiendo que es de tres cifras y termina cuando el ultimo carácter es 10 (el salto de línea). Si en tal caso no es un salto de línea, sale la siguiente lógica: El numero tiene 3 dígitos. Como es de 4 cifras, multiplicamos por 10 para crear un espacio (cero) y lo sumamos por el ultimo digito que hay.
 
 Prueba 04. Se amplia el caso con números de 5 dígitos. Se ve un patron.
+
+Prueba 05. El patrón el siguiente: el punto de parada es cuando se lee un salto de linea (10). Cada que no haya ese salto se esta 'insertando' un nuevo digito por lo que multiplicaríamos por 10 y sumariamos el ultimo digito leído. 
