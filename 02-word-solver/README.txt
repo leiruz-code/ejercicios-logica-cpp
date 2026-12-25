@@ -5,3 +5,5 @@ Prueba 01. En la versión anterior, el programa esta limitado a dos cifras. Si q
 Prueba 02. Hasta ahora hemos visto casos de números de 2 cifras (cuya solución fue extraer el numero decimal y luego sumar las unidades). Para esta prueba se contempla cuando un numero es de 3 o 4 cifras. Se usa dos variables independientes que serán ejecutadas si es de 3 cifras o de 4 cifras según sea el caso. 
 
 Prueba 03. Ahora se usa una sola variable para ambos casos. Se empieza asumiendo que es de tres cifras y termina cuando el ultimo carácter es 10 (el salto de línea). Si en tal caso no es un salto de línea, sale la siguiente lógica: El numero tiene 3 dígitos. Como es de 4 cifras, multiplicamos por 10 para crear un espacio (cero) y lo sumamos por el ultimo digito que hay.
+
+Prueba 04. Se amplia el caso con números de 5 dígitos. Se ve un patron.
