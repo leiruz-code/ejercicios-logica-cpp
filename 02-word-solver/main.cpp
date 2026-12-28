@@ -162,7 +162,7 @@ int main(){
 	int num_original = 0;
 	categorias modo = MAYUSCULAS;
 	
-	cout<<"Ingresa numeros de N cifras cada uno separado por ',': ";
+	const char puntuacion[8] = {'!', '?', ',', '.', ' ', ';', '"', '\''};
 	
 	do{
 		num_user = cin.get();
@@ -175,7 +175,6 @@ int main(){
 			num_original = num_original * 10 + (num_user - '0');
 			num_user = cin.get();
 		}
-		
 		switch(modo){
 			case MAYUSCULAS:
 				num_original = num_original % 27;
@@ -200,39 +199,12 @@ int main(){
 				if(num_original==0){
 					modo = MAYUSCULAS;
 				}else{
-					switch(num_original){
-							case 1:
-								caracter = '!'; 
-								break;
-							case 2:
-								caracter = '?'; 
-								break;
-							case 3:
-								caracter = ','; 
-								break;
-							case 4:
-								caracter = '.'; 
-								break;
-							case 5:
-								caracter = ' '; 
-								break;
-							case 6:
-								caracter = ';';
-								break;
-							case 7:
-								caracter = '"'; 
-								break;
-							case 8:
-								caracter = '\'';
-								break;
-						}
-						cout<<caracter;
-					}
-					break;
+					caracter = puntuacion[num_original - 1];
+					cout<<caracter;
+				}
+				break;
 		}
 	}while(num_user != 10);
-	
-	
 	return 0;
 }
 /* Prueba 07 */
